@@ -12,6 +12,16 @@ git clone https://github.com/vishant-art/handoff ~/.claude/skills/handoff
 
 Start a new Claude Code session and the skill loads. To use it in one project only, clone it into that project's `.claude/skills/` folder.
 
+## Needs
+
+Nothing to install. `git` is used for the branch and commit lines if the project is a repo.
+
+## First run
+
+Near the end of a long coding session, type `/handoff` or say "save context".
+
+You should see the state file overwritten (about 50 lines), a RESUME FROM HERE line in any long file still in progress, and one copyable code block that starts with "Continue this session. Here is where we left off:". Paste that block into a new chat to continue.
+
 ## Inside
 
 - `SKILL.md`: the method and the rules, with the reason for each.
